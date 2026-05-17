@@ -1,0 +1,10 @@
+packages:
+  - "api"
+  - "starter"
+
+# pnpm 11: allow native/postinstall scripts for these packages (required for API + Next.js)
+allowBuilds:
+  better-sqlite3: true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true

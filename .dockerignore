@@ -1,0 +1,15 @@
+node_modules
+**/node_modules
+.next
+**/.next
+.git
+.cursor
+api/data
+**/*.db
+.env
+.env.*
+!.env.example
+starter/.env
+coverage
+**/*.md
+terminals

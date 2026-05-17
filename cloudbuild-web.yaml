@@ -1,0 +1,11 @@
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -f
+      - Dockerfile.web
+      - -t
+      - gcr.io/outfit-vision/asset-tracking-web
+      - .
+images:
+  - gcr.io/outfit-vision/asset-tracking-web
